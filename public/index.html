@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeopleRead AI | Behavioral Risk Insight</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">GEN-AI + ML PROJECT</p>
+        <h1>PeopleRead AI</h1>
+        <p>
+          Answer 12 evidence-based behavior questions. Get a pattern estimate
+          across Machiavellianism, Narcissism, and Psychopathy with practical
+          defense strategies.
+        </p>
+      </header>
+
+      <section class="card" id="questionCard">
+        <div class="meta-row">
+          <span id="progressText">Question 1 of 12</span>
+          <span id="progressPercent">8%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <h2 id="questionText">Loading question...</h2>
+        <p class="status-line" id="statusLine">Select a score to continue.</p>
+
+        <div class="scale">
+          <button data-score="1">1</button>
+          <button data-score="2">2</button>
+          <button data-score="3">3</button>
+          <button data-score="4">4</button>
+          <button data-score="5">5</button>
+        </div>
+        <p class="scale-caption">1 = Strongly Disagree, 5 = Strongly Agree</p>
+
+        <div class="actions">
+          <button id="prevBtn" class="secondary">Previous</button>
+          <button id="nextBtn" class="primary" disabled>Next</button>
+        </div>
+      </section>
+
+      <section class="card hidden" id="resultCard">
+        <h2>Analysis Report</h2>
+        <p class="sub" id="summaryText"></p>
+        <div class="pill-row">
+          <span class="pill" id="dominantPill">Dominant: -</span>
+          <span class="pill" id="confidencePill">Confidence: -</span>
+          <span class="pill" id="modelPill">Model: -</span>
+        </div>
+
+        <div class="score-grid">
+          <div class="score-item">
+            <label>Machiavellianism</label>
+            <strong id="machScore">0%</strong>
+          </div>
+          <div class="score-item">
+            <label>Narcissism</label>
+            <strong id="narcScore">0%</strong>
+          </div>
+          <div class="score-item">
+            <label>Psychopathy</label>
+            <strong id="psyScore">0%</strong>
+          </div>
+          <div class="score-item overall">
+            <label>Overall Risk</label>
+            <strong id="overallScore">0%</strong>
+          </div>
+        </div>
+
+        <p id="riskBandText"></p>
+        <div class="bar-wrap">
+          <div class="bar-label"><span>Machiavellianism</span><span id="machBarLabel">0%</span></div>
+          <div class="meter"><div class="meter-fill" id="machBar"></div></div>
+          <div class="bar-label"><span>Narcissism</span><span id="narcBarLabel">0%</span></div>
+          <div class="meter"><div class="meter-fill" id="narcBar"></div></div>
+          <div class="bar-label"><span>Psychopathy</span><span id="psyBarLabel">0%</span></div>
+          <div class="meter"><div class="meter-fill" id="psyBar"></div></div>
+        </div>
+        <h3>Recommended Action Plan</h3>
+        <ul id="adviceList"></ul>
+        <p class="disclaimer" id="disclaimerText"></p>
+
+        <div class="actions">
+          <button id="copyBtn" class="secondary">Copy Report</button>
+          <button id="restartBtn" class="secondary">Retake Assessment</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

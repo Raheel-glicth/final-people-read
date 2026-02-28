@@ -1,0 +1,286 @@
+:root {
+  --bg: #f6f7ef;
+  --ink: #1b211d;
+  --muted: #505a52;
+  --card: #ffffffd9;
+  --primary: #146356;
+  --primary-strong: #0e4f45;
+  --accent: #df6d14;
+  --line: #d7ddd5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Outfit", sans-serif;
+  background: radial-gradient(circle at top left, #fef6dc 0%, var(--bg) 40%);
+  color: var(--ink);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.bg-shape {
+  position: fixed;
+  border-radius: 999px;
+  filter: blur(8px);
+  z-index: -1;
+}
+
+.bg-shape-1 {
+  width: 340px;
+  height: 340px;
+  background: #ffcc95;
+  top: -120px;
+  right: -40px;
+}
+
+.bg-shape-2 {
+  width: 280px;
+  height: 280px;
+  background: #b9e5d4;
+  bottom: -80px;
+  left: -80px;
+}
+
+.app-shell {
+  width: min(900px, 92vw);
+  margin: 40px auto;
+  display: grid;
+  gap: 20px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.hero p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  max-width: 72ch;
+  line-height: 1.5;
+}
+
+.eyebrow {
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 22px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 12px 30px #10151512;
+}
+
+.status-line {
+  margin: 10px 0 0;
+  color: #1b6f61;
+  font-size: 0.92rem;
+}
+
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #edf0eb;
+  overflow: hidden;
+  margin: 10px 0 18px;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), #37a487);
+  transition: width 220ms ease;
+}
+
+h2 {
+  font-family: "Space Grotesk", sans-serif;
+  margin: 0;
+}
+
+.scale {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.scale button {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.scale button.active {
+  border-color: var(--primary);
+  background: #d5f1e8;
+  color: #103a33;
+}
+
+.scale button:hover {
+  transform: translateY(-1px);
+}
+
+.scale-caption,
+.sub,
+.disclaimer {
+  color: var(--muted);
+}
+
+.actions {
+  margin-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+button.primary,
+button.secondary {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-family: "Outfit", sans-serif;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button.primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+button.primary:hover {
+  background: var(--primary-strong);
+}
+
+button.primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: #e7ebe5;
+}
+
+.hidden {
+  display: none;
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #e6f1eb;
+  color: #1a463d;
+}
+
+.score-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.score-item {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  background: #fff;
+}
+
+.score-item label {
+  display: block;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.score-item strong {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.3rem;
+}
+
+.score-item.overall {
+  background: #fff4e9;
+  border-color: #edc8a4;
+}
+
+.bar-wrap {
+  margin-top: 14px;
+}
+
+.bar-label {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.86rem;
+  margin: 8px 0 5px;
+}
+
+.meter {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #ecf0ea;
+  overflow: hidden;
+}
+
+.meter-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #df6d14, #e89c52);
+  transition: width 260ms ease;
+}
+
+ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    margin: 22px auto;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .score-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

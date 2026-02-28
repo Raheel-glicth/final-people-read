@@ -1,0 +1,26 @@
+{
+  "name": "projectpeopleread",
+  "version": "1.0.0",
+  "description": "AI-assisted interpersonal risk profiling app for portfolio use.",
+  "main": "src/server.js",
+  "scripts": {
+    "train": "python ml/train_model.py",
+    "train:win": "py -3 ml/train_model.py",
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "ml",
+    "llm",
+    "genai",
+    "dark-triad",
+    "portfolio"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}

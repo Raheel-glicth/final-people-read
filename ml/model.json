@@ -1,0 +1,87 @@
+{
+  "modelType": "multiclass-logistic-regression",
+  "version": "1.1.0-python",
+  "trainedAt": "2026-02-26T16:31:08.780544+00:00",
+  "labelOrder": [
+    "machiavellianism",
+    "narcissism",
+    "psychopathy"
+  ],
+  "questionCount": 12,
+  "features": [
+    "They use charm strategically to get outcomes.",
+    "They feel entitled to special treatment.",
+    "They lie or hide facts when it benefits them.",
+    "They show very low empathy for people they hurt.",
+    "They pressure me to move too fast emotionally.",
+    "They become hostile when criticized.",
+    "They enjoy controlling conversations and decisions.",
+    "They shift blame even when clearly at fault.",
+    "They treat boundaries as obstacles to overcome.",
+    "They use guilt, fear, or confusion to influence me.",
+    "They show patterns of impulsive harmful behavior.",
+    "They isolate me from trusted people."
+  ],
+  "normalization": {
+    "scale": "likert_1_to_5"
+  },
+  "coefficients": [
+    [
+      1.232726213329011,
+      -0.430011690936918,
+      0.6545902237198374,
+      -0.8391581632513551,
+      0.024510260500930765,
+      -1.5935012005115252,
+      0.36039093743265505,
+      0.2370525589289974,
+      0.45035206175989995,
+      0.12389545911541104,
+      -0.7489554602701645,
+      0.25122473038113835
+    ],
+    [
+      -0.48617687671078325,
+      1.6956292341699126,
+      -0.9455625052808857,
+      -0.3746265354484398,
+      0.01423978408928357,
+      1.5045149231712152,
+      0.5722822519550423,
+      -0.06280037749013075,
+      -0.31828557470586416,
+      -0.27838183262445176,
+      -0.6391014509879515,
+      -0.3632772778033049
+    ],
+    [
+      -0.7463976152852808,
+      -1.2659137445591035,
+      0.29110589210849885,
+      1.2133314135943696,
+      -0.038378378743842874,
+      0.08872645799461897,
+      -0.932339795260547,
+      -0.1744309001371319,
+      -0.13201715863832642,
+      0.1550923671940826,
+      1.3884202697028383,
+      0.11153013390973189
+    ]
+  ],
+  "intercepts": [
+    -0.029739269789901875,
+    -0.29437515347155757,
+    0.32411442326146234
+  ],
+  "metrics": {
+    "trainAccuracy": 0.9991,
+    "testAccuracy": 0.9963,
+    "samplesTrain": 1080,
+    "samplesTest": 270
+  },
+  "trainer": {
+    "language": "python",
+    "algorithm": "softmax_regression"
+  }
+}
